@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta standardowa -->
+    <color name="studio_bg">#F4F1EA</color>
+    <color name="studio_surface">#FFFFFF</color>
+    <color name="studio_surface_subtle">#EBE6DC</color>
+    <color name="studio_text_primary">#1A1D1B</color>
+    <color name="studio_text_secondary">#525753</color>
+    <color name="studio_border">#D4CDC0</color>
+    <color name="studio_border_strong">#8C8577</color>
+    <color name="studio_primary">#B44324</color>
+    <color name="studio_primary_pressed">#92341A</color>
+    <color name="studio_on_primary">#FFFFFF</color>
+    <color name="studio_secondary_bg">#EAE5DB</color>
+    <color name="studio_secondary_pressed">#DCD5C7</color>
+    <color name="studio_timer_accent">#1C4E4F</color>
+    <color name="studio_selected_bg">#FDF3EF</color>
+
+    <color name="studio_hit_bg">#E6EFF6</color>
+    <color name="studio_hit_border">#1E5B88</color>
+    <color name="studio_hit_text">#123C5C</color>
+
+    <color name="studio_miss_bg">#F9ECE6</color>
+    <color name="studio_miss_border">#A63D1F</color>
+    <color name="studio_miss_text">#7A2811</color>
+
+    <!-- Kolory akordów w trybie standardowym -->
+    <color name="chord_a_accent">#C24B27</color>
+    <color name="chord_b_accent">#1E5B88</color>
+    <color name="chord_c_accent">#256B52</color>
+    <color name="chord_d_accent">#9A6B12</color>
+    <color name="chord_e_accent">#6A408D</color>
+    <color name="chord_f_accent">#2C3E50</color>
+
+    <!-- Paleta wysokiego kontrastu (czarne tło, biały i żółty tekst) -->
+    <color name="hc_bg">#000000</color>
+    <color name="hc_surface">#0F0F0F</color>
+    <color name="hc_surface_subtle">#1C1C1C</color>
+    <color name="hc_text_primary">#FFFFFF</color>
+    <color name="hc_text_secondary">#FFE600</color>
+    <color name="hc_border">#FFFFFF</color>
+    <color name="hc_border_strong">#FFE600</color>
+    <color name="hc_primary">#FFE600</color>
+    <color name="hc_primary_pressed">#D9C300</color>
+    <color name="hc_on_primary">#000000</color>
+    <color name="hc_secondary_bg">#1A1A1A</color>
+    <color name="hc_secondary_pressed">#333333</color>
+    <color name="hc_timer_accent">#FFE600</color>
+    <color name="hc_selected_bg">#242200</color>
+
+    <color name="hc_hit_bg">#002B4D</color>
+    <color name="hc_hit_border">#40E0FF</color>
+    <color name="hc_hit_text">#FFFFFF</color>
+
+    <color name="hc_miss_bg">#3D1400</color>
+    <color name="hc_miss_border">#FF9E2C</color>
+    <color name="hc_miss_text">#FFFFFF</color>
+
+    <!-- Paleta akordów (wysoki kontrast) -->
+    <color name="hc_chord_a">#FFE600</color>
+    <color name="hc_chord_b">#40E0FF</color>
+    <color name="hc_chord_c">#FFFFFF</color>
+    <color name="hc_chord_d">#FF9E2C</color>
+    <color name="hc_chord_e">#7CFC98</color>
+    <color name="hc_chord_f">#E0B0FF</color>
+</resources>

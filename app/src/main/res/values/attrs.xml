@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="ncBackground" format="color|reference" />
+    <attr name="ncSurface" format="color|reference" />
+    <attr name="ncSurfaceSubtle" format="color|reference" />
+    <attr name="ncTextPrimary" format="color|reference" />
+    <attr name="ncTextSecondary" format="color|reference" />
+    <attr name="ncBorder" format="color|reference" />
+    <attr name="ncBorderStrong" format="color|reference" />
+    <attr name="ncPrimary" format="color|reference" />
+    <attr name="ncPrimaryPressed" format="color|reference" />
+    <attr name="ncOnPrimary" format="color|reference" />
+    <attr name="ncSecondaryBg" format="color|reference" />
+    <attr name="ncSecondaryPressed" format="color|reference" />
+    <attr name="ncTimerAccent" format="color|reference" />
+    <attr name="ncHitBg" format="color|reference" />
+    <attr name="ncHitBorder" format="color|reference" />
+    <attr name="ncHitText" format="color|reference" />
+    <attr name="ncMissBg" format="color|reference" />
+    <attr name="ncMissBorder" format="color|reference" />
+    <attr name="ncMissText" format="color|reference" />
+    <attr name="ncSelectedOptionBg" format="color|reference" />
+</resources>

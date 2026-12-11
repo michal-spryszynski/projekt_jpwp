@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeuroChord</string>
+    <string name="app_subtitle">Trening słuchu i reakcji</string>
+
+    <!-- Dostępność dla seniorów -->
+    <string name="a11y_section_title">Widok i czytelność</string>
+    <string name="a11y_high_contrast">Wysoki kontrast</string>
+    <string name="a11y_large_zoom">Większe zbliżenie</string>
+
+    <!-- Menu główne: poziomy -->
+    <string name="menu_level_header">Poziom i liczba akordów</string>
+    <string name="menu_level_1">Poziom 1 · 2 akordy (5,5 s)</string>
+    <string name="menu_level_2">Poziom 2 · 3 akordy (4,0 s)</string>
+    <string name="menu_level_3">Poziom 3 · 4 akordy (3,2 s)</string>
+    <string name="menu_level_4">Poziom 4 · 6 akordów (2,6 s)</string>
+
+    <!-- Menu główne: tryby rozgrywki -->
+    <string name="menu_mode_header">Tryb rozgrywki</string>
+    <string name="menu_mode_classic">Klasyczny — kształt i dźwięk</string>
+    <string name="menu_mode_audio_only">Tylko słuch — ukryty kształt</string>
+    <string name="menu_mode_adaptive">Adaptacyjny — przyspiesza po serii, −5 pkt za błąd</string>
+    <string name="menu_mode_stroop">Zmyłka Stroopa — ignoruj mylący obraz</string>
+
+    <!-- Menu główne: czas i akcje -->
+    <string name="menu_duration_header">Czas trwania sesji</string>
+    <string name="menu_duration_30">30 s</string>
+    <string name="menu_duration_45">45 s</string>
+    <string name="menu_duration_60">60 s</string>
+    <string name="menu_duration_90">90 s</string>
+
+    <string name="btn_start_game">Rozpocznij sesję</string>
+    <string name="btn_preview_chords">Przesłuchaj akordy</string>
+    <string name="preview_chords_title">Odsłuch akordów</string>
+    <string name="preview_chords_subtitle">Dotknij dowolny akord, aby zapamiętać jego brzmienie i kształt.</string>
+    <string name="btn_close">Zamknij</string>
+
+    <!-- Historia wyników -->
+    <string name="menu_history_header">Ostatnie sesje</string>
+    <string name="btn_clear_history">Wyczyść historię</string>
+    <string name="dialog_clear_title">Wyczyścić historię?</string>
+    <string name="dialog_clear_message">Wszystkie zapisane wyniki sesji zostaną trwale usunięte z urządzenia.</string>
+    <string name="dialog_clear_confirm">Usuń wszystko</string>
+    <string name="dialog_cancel">Anuluj</string>
+    <string name="toast_history_cleared">Historia wyników została wyczyszczona.</string>
+    <string name="toast_history_clear_error">Nie udało się wyczyścić historii.</string>
+
+    <!-- Ekran rozgrywki -->
+    <string name="label_time_default">00:45</string>
+    <string name="label_score_format">Wynik: %1$d</string>
+    <string name="label_streak_format">Seria: %1$d</string>
+    <string name="pad_key_prefix">Akord %1$s</string>
+    <string name="btn_pause_game">Pauza</string>
+    <string name="btn_replay_chord">Powtórz dźwięk</string>
+
+    <string name="feedback_ready">Przygotuj się…</string>
+    <string name="feedback_listen_and_tap">Wybierz usłyszany akord</string>
+    <string name="feedback_listen_only">Słuchaj uważnie — rozpoznaj akord</string>
+    <string name="feedback_stroop_hint">Wybierz dźwięk — ignoruj mylący obraz</string>
+    <string name="feedback_hit_format">Dobrze · %1$d ms</string>
+    <string name="feedback_hit_streak_format">Dobrze · %1$d ms (seria %2$d)</string>
+    <string name="feedback_miss_reveal">Błąd — poprawny akord: %1$s</string>
+    <string name="feedback_timeout_reveal">Czas minął — poprawny akord: %1$s</string>
+
+    <string name="audio_only_prompt">?</string>
+    <string name="audio_only_label">Zagadka słuchowa</string>
+
+    <!-- Pauza -->
+    <string name="pause_title">Sesja wstrzymana</string>
+    <string name="pause_subtitle">Zegar został zatrzymany. Możesz wrócić do gry w tym samym miejscu.</string>
+    <string name="btn_resume_game">Wznów grę</string>
+    <string name="btn_quit_to_menu">Zakończ i wróć</string>
+
+    <!-- Podsumowanie -->
+    <string name="summary_title">Koniec sesji</string>
+    <string name="summary_meta_format">Poziom %1$d · %2$s · %3$d s</string>
+    <string name="summary_metric_score">Punkty</string>
+    <string name="summary_metric_accuracy">Skuteczność</string>
+    <string name="summary_metric_reaction">Śr. reakcja</string>
+    <string name="summary_metric_streak">Najlepsza seria</string>
+    <string name="summary_hits_format">%1$d z %2$d trafień</string>
+    <string name="summary_ms_format">%1$d ms</string>
+    <string name="summary_saved_ok">Wynik zapisano w historii urządzenia.</string>
+    <string name="summary_saved_error">Nie udało się zapisać wyniku do pliku.</string>
+    <string name="btn_play_again">Zagraj ponownie</string>
+    <string name="btn_back_to_menu">Wróć do menu</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NeuroChord" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/studio_bg</item>
+        <item name="android:statusBarColor">@color/studio_bg</item>
+        <item name="android:navigationBarColor">@color/studio_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/studio_primary</item>
+        <item name="colorAccent">@color/studio_timer_accent</item>
+
+        <item name="ncBackground">@color/studio_bg</item>
+        <item name="ncSurface">@color/studio_surface</item>
+        <item name="ncSurfaceSubtle">@color/studio_surface_subtle</item>
+        <item name="ncTextPrimary">@color/studio_text_primary</item>
+        <item name="ncTextSecondary">@color/studio_text_secondary</item>
+        <item name="ncBorder">@color/studio_border</item>
+        <item name="ncBorderStrong">@color/studio_border_strong</item>
+        <item name="ncPrimary">@color/studio_primary</item>
+        <item name="ncPrimaryPressed">@color/studio_primary_pressed</item>
+        <item name="ncOnPrimary">@color/studio_on_primary</item>
+        <item name="ncSecondaryBg">@color/studio_secondary_bg</item>
+        <item name="ncSecondaryPressed">@color/studio_secondary_pressed</item>
+        <item name="ncTimerAccent">@color/studio_timer_accent</item>
+        <item name="ncHitBg">@color/studio_hit_bg</item>
+        <item name="ncHitBorder">@color/studio_hit_border</item>
+        <item name="ncHitText">@color/studio_hit_text</item>
+        <item name="ncMissBg">@color/studio_miss_bg</item>
+        <item name="ncMissBorder">@color/studio_miss_border</item>
+        <item name="ncMissText">@color/studio_miss_text</item>
+        <item name="ncSelectedOptionBg">@color/studio_selected_bg</item>
+    </style>
+
+    <style name="Theme.NeuroChord.HighContrast" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/hc_bg</item>
+        <item name="android:statusBarColor">@color/hc_bg</item>
+        <item name="android:navigationBarColor">@color/hc_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/hc_primary</item>
+        <item name="colorAccent">@color/hc_timer_accent</item>
+
+        <item name="ncBackground">@color/hc_bg</item>
+        <item name="ncSurface">@color/hc_surface</item>
+        <item name="ncSurfaceSubtle">@color/hc_surface_subtle</item>
+        <item name="ncTextPrimary">@color/hc_text_primary</item>
+        <item name="ncTextSecondary">@color/hc_text_secondary</item>
+        <item name="ncBorder">@color/hc_border</item>
+        <item name="ncBorderStrong">@color/hc_border_strong</item>
+        <item name="ncPrimary">@color/hc_primary</item>
+        <item name="ncPrimaryPressed">@color/hc_primary_pressed</item>
+        <item name="ncOnPrimary">@color/hc_on_primary</item>
+        <item name="ncSecondaryBg">@color/hc_secondary_bg</item>
+        <item name="ncSecondaryPressed">@color/hc_secondary_pressed</item>
+        <item name="ncTimerAccent">@color/hc_timer_accent</item>
+        <item name="ncHitBg">@color/hc_hit_bg</item>
+        <item name="ncHitBorder">@color/hc_hit_border</item>
+        <item name="ncHitText">@color/hc_hit_text</item>
+        <item name="ncMissBg">@color/hc_miss_bg</item>
+        <item name="ncMissBorder">@color/hc_miss_border</item>
+        <item name="ncMissText">@color/hc_miss_text</item>
+        <item name="ncSelectedOptionBg">@color/hc_selected_bg</item>
+    </style>
+</resources>
